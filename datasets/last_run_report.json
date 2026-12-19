@@ -1,81 +1,81 @@
 {
-  "run_date": "2026-12-18",
+  "run_date": "2026-12-19",
   "notebooks_collected": 400,
-  "notebooks_parsed": 400,
+  "notebooks_parsed": 398,
   "repos_sampled": 147,
   "strata": [
-    "repo_size:size:<500",
+    "repo_size:size:500..5000",
+    "stars:very_popular",
+    "stars:head",
     "activity:recent_push",
-    "age:created_2015",
-    "stars:medium",
-    "topic:statistics",
-    "stars:long_tail",
-    "stars:small"
+    "stars:popular",
+    "age:created_2016",
+    "topic:education"
   ],
   "top_libraries": [
     {
       "library": "numpy",
       "category": "array",
-      "adoption_pct": 57.25,
-      "notebook_count": 229
-    },
-    {
-      "library": "pandas",
-      "category": "array",
-      "adoption_pct": 47.25,
-      "notebook_count": 189
+      "adoption_pct": 57.789,
+      "notebook_count": 230
     },
     {
       "library": "matplotlib",
       "category": "plotting",
-      "adoption_pct": 45.25,
-      "notebook_count": 181
+      "adoption_pct": 50.503,
+      "notebook_count": 201
     },
     {
-      "library": "scikit_learn",
-      "category": "ml",
-      "adoption_pct": 16.5,
-      "notebook_count": 66
-    },
-    {
-      "library": "seaborn",
-      "category": "plotting",
-      "adoption_pct": 16.25,
-      "notebook_count": 65
-    },
-    {
-      "library": "scipy",
-      "category": "scientific",
-      "adoption_pct": 11.25,
-      "notebook_count": 45
+      "library": "pandas",
+      "category": "array",
+      "adoption_pct": 35.176,
+      "notebook_count": 140
     },
     {
       "library": "pytorch",
       "category": "deep_learning",
-      "adoption_pct": 9.25,
-      "notebook_count": 37
+      "adoption_pct": 20.352,
+      "notebook_count": 81
     },
     {
-      "library": "statsmodels",
+      "library": "scikit_learn",
+      "category": "ml",
+      "adoption_pct": 16.08,
+      "notebook_count": 64
+    },
+    {
+      "library": "seaborn",
+      "category": "plotting",
+      "adoption_pct": 13.065,
+      "notebook_count": 52
+    },
+    {
+      "library": "scipy",
       "category": "scientific",
-      "adoption_pct": 7.0,
-      "notebook_count": 28
+      "adoption_pct": 8.291,
+      "notebook_count": 33
     },
     {
       "library": "tensorflow",
       "category": "deep_learning",
-      "adoption_pct": 5.25,
-      "notebook_count": 21
+      "adoption_pct": 6.03,
+      "notebook_count": 24
     },
     {
       "library": "requests",
       "category": "data_io",
-      "adoption_pct": 4.25,
-      "notebook_count": 17
+      "adoption_pct": 4.523,
+      "notebook_count": 18
+    },
+    {
+      "library": "ipywidgets",
+      "category": "interactive",
+      "adoption_pct": 2.513,
+      "notebook_count": 10
     }
   ],
   "client_stats": {
-    "core_requests": 529,
+    "core_requests": 518,
     "search_requests": 7,
     "cache_hits": 0,
     "conditional_not_modified": 0,
